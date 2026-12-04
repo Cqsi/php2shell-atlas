@@ -19,19 +19,9 @@
       "url": "https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/",
       "publishedAt": "2026-11-25T15:00:00.000Z",
       "date": "25 Nov 2026"
-    },
-    {
-      "title": "How exposure management can help public sector prepare for PHP2Shell-like vulnerabilities",
-      "description": "<p><span>PHP2Shell showed how fast a runtime-level flaw can go from disclosure to confirmed exploitation. Here’s how federal, state, local, and education teams can prepare for PHP2Shell-like",
-      "source": "Tenable",
-      "kind": "company",
-      "image": "",
-      "url": "https://www.tenable.com/blog/public-sector-exposure-management-php2shell",
-      "publishedAt": "2026-11-20T14:00:00.000Z",
-      "date": "20 Nov 2026"
     }
   ],
-  "checkedAt": "2026-12-04T09:01:56.056Z",
+  "checkedAt": "2026-12-04T18:02:12.557Z",
   "feedsAvailable": 41,
   "feedsTotal": 41,
   "searchMatches": 0
