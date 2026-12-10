@@ -1,17 +1,17 @@
 {
   "items": [
     {
-      "title": "Palo Alto Networks warns of Fragnesia flaw exploited in PAN-OS attacks",
-      "description": "Threat actors are chaining exploits for the PHP2Shell and Fragnesia vulnerabilities to target Palo Alto Networks devices with management interfaces exposed to the internet. [...]",
-      "source": "BleepingComputer",
+      "title": "PHP2Shell Exposure Persists Across Thousands of Vendors, Panorays Data Shows",
+      "description": "New research reveals a persistent gap in third-party remediation despite a 58% decline in exposed vendors across enterprise supply chains.",
+      "source": "HackRead",
       "kind": "reporting",
       "image": "",
-      "url": "https://www.bleepingcomputer.com/news/security/palo-alto-networks-warns-of-fragnesia-flaw-exploited-in-pan-os-attacks/",
-      "publishedAt": "2026-11-25T22:05:09.000Z",
-      "date": "25 Nov 2026"
+      "url": "https://hackread.com/php2shell-exposure-persists-vendors-panorays-data/",
+      "publishedAt": "2026-12-09T17:44:34.000Z",
+      "date": "9 Dec 2026"
     }
   ],
-  "checkedAt": "2026-12-09T15:33:07.727Z",
+  "checkedAt": "2026-12-10T05:58:34.173Z",
   "feedsAvailable": 41,
   "feedsTotal": 41,
   "searchMatches": 0
