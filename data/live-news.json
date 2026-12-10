@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "title": "Log4Shell 5 years later: What we learned, and what we’re still getting wrong",
+      "description": "<p>Five years after Log4Shell, PHP2Shell and HTTP2Shell show that attackers and tools have changed, but patching habits and visibility into shared components have not.</p><h2><strong>Key tak",
+      "source": "Tenable",
+      "kind": "company",
+      "image": "",
+      "url": "https://www.tenable.com/blog/log4shell-5-years-later-what-we-learned-and-what-were-still-getting-wrong",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "date": "10 Dec 2026"
+    },
+    {
       "title": "PHP2Shell Exposure Persists Across Thousands of Vendors, Panorays Data Shows",
       "description": "New research reveals a persistent gap in third-party remediation despite a 58% decline in exposed vendors across enterprise supply chains.",
       "source": "HackRead",
@@ -11,7 +21,7 @@
       "date": "9 Dec 2026"
     }
   ],
-  "checkedAt": "2026-12-10T05:58:34.173Z",
+  "checkedAt": "2026-12-10T22:52:29.021Z",
   "feedsAvailable": 41,
   "feedsTotal": 41,
   "searchMatches": 0
